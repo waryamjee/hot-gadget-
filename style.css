@@ -20,3 +20,69 @@
     padding: 9px 25px;
     cursor: pointer;
 }
+
+
+.smartphone .card,
+.Laptop .card {
+    width: 92%;
+    margin: 0 auto;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15),
+                0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.smartphone .card h5,
+.Laptop .card h5 {
+    margin: 0 0 12px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.smartphone .card .buy-now-button,
+.Laptop .card .buy-now-button {
+    display: block;
+    width: 140px;
+    margin: 0 auto 20px;
+    padding: 9px 12px;
+    font-size: 1rem;
+}
+
+.smartphone,
+.Laptop {
+    margin-top: 80px;
+}
+
+.smartphone-heading {
+    margin-bottom: 20px;
+}
+
+.smartphone .see-all,
+.Laptop .see-all {
+    color: #ff8c00;
+    text-decoration: none;
+}
+
+.smartphone .see-all:hover,
+.smartphone .see-all:focus,
+.Laptop .see-all:hover,
+.Laptop .see-all:focus {
+    color: #e07800;
+    text-decoration: underline;
+}
+
+#subscribe{
+    height: 300px;
+    padding: 50px;
+    margin-top: auto;
+}
+
+#subscribe h6{
+    color: grey;
+}
+
+
+footer{
+    text-align: center;
+}

@@ -1,0 +1,22 @@
+.banner-bg {
+    background-image: url("resorces/bg-2.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: auto 30%;
+}
+
+#carouselExampleControls {
+    background-image: url("resorces/bg-1.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto 85%;
+}
+
+.buy-now-button{
+    background-image: linear-gradient(to bottom, gray 0%, black 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 25px;
+    cursor: pointer;
+}
